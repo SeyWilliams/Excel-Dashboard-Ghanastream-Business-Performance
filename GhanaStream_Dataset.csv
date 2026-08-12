@@ -1,0 +1,2001 @@
+Order ID,Subscription Date,Tier,Plan Type,Subscription Fee,Region,Device,Status,Churn Flag,State,Discount
+ORD0001,2023-02-10,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0002,2023-11-14,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0003,2023-09-21,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0004,2024-10-30,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0005,2024-01-30,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Eastern,0.1
+ORD0006,2024-05-30,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0007,2023-10-05,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0008,2023-12-16,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0009,2024-04-28,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0010,2023-02-25,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD0011,2024-01-14,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0012,2023-07-09,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0013,2024-02-21,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0014,2024-04-17,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0015,2023-04-21,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0016,2023-11-23,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD0017,2024-05-20,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD0018,2023-07-29,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0019,2023-01-09,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0020,2023-01-26,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD0021,2024-01-29,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0022,2023-02-27,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0023,2023-07-13,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD0024,2024-12-01,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD0025,2024-05-30,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.0
+ORD0026,2024-11-13,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0027,2023-01-02,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western North,0.1
+ORD0028,2023-10-16,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0029,2024-10-12,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0030,2024-11-04,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0031,2023-10-28,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Bono,0.1
+ORD0032,2023-03-17,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD0033,2023-07-25,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Bono,0.1
+ORD0034,2023-04-17,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD0035,2024-11-15,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Ashanti,0.0
+ORD0036,2024-12-11,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Western,0.1
+ORD0037,2024-10-14,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD0038,2023-10-13,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD0039,2023-07-24,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0040,2024-11-22,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0041,2024-06-24,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0042,2024-10-10,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0043,2024-04-17,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ahafo,0.1
+ORD0044,2024-12-25,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Western,0.1
+ORD0045,2024-08-18,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0046,2024-12-13,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0047,2024-03-24,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.0
+ORD0048,2023-07-03,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0049,2023-09-11,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0050,2024-11-07,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0051,2023-02-02,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD0052,2024-02-20,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD0053,2023-02-18,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0054,2023-11-30,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0055,2023-05-21,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0056,2023-11-22,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Western,0.1
+ORD0057,2024-01-23,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0058,2023-10-17,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0059,2023-10-20,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.0
+ORD0060,2024-11-09,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD0061,2023-07-18,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0062,2023-06-17,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0063,2024-05-05,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0064,2023-04-01,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0065,2023-12-12,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0066,2024-05-26,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0067,2023-12-30,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0068,2024-03-25,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0069,2023-11-10,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Western,0.1
+ORD0070,2023-08-02,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0071,2024-06-17,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Oti,0.0
+ORD0072,2024-03-29,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.1
+ORD0073,2024-01-11,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD0074,2024-03-30,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0075,2024-08-31,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0076,2024-03-30,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0077,2024-02-08,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0078,2024-11-23,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD0079,2023-05-22,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0080,2024-11-21,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0081,2023-11-19,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0082,2023-11-01,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0083,2023-04-19,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD0084,2024-02-08,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD0085,2023-10-12,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0086,2024-04-03,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0087,2024-12-22,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0088,2023-06-27,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0089,2024-03-19,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0090,2024-08-14,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0091,2024-02-02,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0092,2024-09-18,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0093,2023-09-19,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD0094,2024-07-13,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Bono,0.0
+ORD0095,2023-09-20,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0096,2023-04-04,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD0097,2023-10-29,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0098,2024-08-28,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD0099,2023-10-28,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0100,2023-06-17,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0101,2023-04-06,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0102,2023-03-14,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD0103,2024-07-23,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0104,2023-01-28,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0105,2023-08-24,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0106,2024-09-01,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0107,2024-06-30,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0108,2023-03-26,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0109,2023-03-07,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Ashanti,0.0
+ORD0110,2024-11-09,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0111,2023-02-12,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0112,2024-03-18,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0113,2023-09-30,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0114,2024-04-24,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Bono,0.1
+ORD0115,2023-05-13,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0116,2024-02-03,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0117,2023-01-31,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0118,2024-03-25,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0119,2023-04-02,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0120,2023-01-27,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Upper East,0.1
+ORD0121,2023-08-14,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0122,2023-08-12,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Western North,0.1
+ORD0123,2023-06-22,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD0124,2023-11-12,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD0125,2024-06-20,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0126,2024-03-05,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0127,2024-10-01,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0128,2024-06-27,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0129,2023-04-13,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD0130,2024-05-12,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0131,2024-12-27,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0132,2024-08-15,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0133,2023-11-28,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD0134,2023-03-10,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0135,2024-01-29,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD0136,2023-09-05,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western North,0.0
+ORD0137,2023-04-02,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.1
+ORD0138,2024-02-17,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD0139,2024-09-10,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.0
+ORD0140,2024-08-05,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0141,2023-12-23,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD0142,2024-12-19,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0143,2024-09-09,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0144,2024-04-19,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0145,2024-02-26,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Western,0.0
+ORD0146,2024-11-09,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD0147,2023-09-08,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0148,2023-07-25,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0149,2024-03-29,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0150,2024-04-01,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD0151,2023-03-03,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0152,2024-03-16,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0153,2024-01-09,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0154,2023-09-18,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0155,2023-09-20,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.1
+ORD0156,2024-03-26,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD0157,2023-11-05,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.1
+ORD0158,2024-12-31,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0159,2024-07-25,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0160,2023-01-02,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0161,2023-04-30,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD0162,2024-10-25,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD0163,2023-09-22,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0164,2024-07-27,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD0165,2024-09-15,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD0166,2023-08-18,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0167,2023-10-21,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD0168,2023-07-29,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0169,2023-04-16,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0170,2023-11-12,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0171,2023-04-12,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.0
+ORD0172,2024-09-01,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0173,2024-02-28,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD0174,2023-01-29,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0175,2024-09-11,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0176,2023-11-29,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD0177,2023-04-15,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0178,2023-03-24,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD0179,2023-09-11,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD0180,2024-05-15,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0181,2024-02-16,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0182,2023-02-06,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD0183,2024-11-25,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD0184,2023-03-14,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD0185,2024-12-29,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0186,2023-10-27,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0187,2023-09-12,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0188,2023-05-20,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD0189,2024-01-06,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0190,2024-04-07,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD0191,2023-06-19,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0192,2024-09-18,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0193,2023-05-16,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0194,2023-03-06,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0195,2024-12-07,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0196,2023-12-02,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD0197,2024-10-19,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0198,2023-09-11,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0199,2023-09-23,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD0200,2023-10-06,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0201,2024-04-15,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.0
+ORD0202,2023-12-24,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0203,2024-11-15,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Western,0.0
+ORD0204,2024-09-17,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0205,2023-01-05,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.1
+ORD0206,2023-02-20,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD0207,2024-06-01,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD0208,2024-04-24,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0209,2023-09-18,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD0210,2023-09-01,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0211,2024-02-17,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0212,2024-06-22,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Eastern,0.0
+ORD0213,2024-11-20,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD0214,2024-11-07,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0215,2024-02-16,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0216,2024-10-01,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0217,2024-05-14,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0218,2023-02-27,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0219,2024-04-18,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0220,2024-01-03,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD0221,2024-03-17,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0222,2023-10-23,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0223,2023-02-19,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0224,2024-04-15,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0225,2024-09-12,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD0226,2024-01-10,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0227,2023-06-04,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0228,2024-05-13,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD0229,2024-07-24,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD0230,2023-06-10,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0231,2024-03-06,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD0232,2023-09-10,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0233,2023-01-30,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD0234,2023-05-05,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD0235,2024-02-18,Premium,Monthly,1500,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.0
+ORD0236,2023-07-03,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0237,2023-11-22,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0238,2023-09-21,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0239,2024-08-13,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0240,2024-04-12,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0241,2024-03-11,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0242,2024-05-08,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0243,2024-05-21,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD0244,2023-07-24,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0245,2024-11-02,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD0246,2024-04-15,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD0247,2023-10-14,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0248,2023-04-07,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.0
+ORD0249,2024-08-28,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0250,2024-07-26,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0251,2023-09-06,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD0252,2023-05-06,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0253,2023-09-08,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Western,0.0
+ORD0254,2024-02-10,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.0
+ORD0255,2023-01-23,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.1
+ORD0256,2023-02-26,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0257,2024-08-04,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD0258,2023-12-04,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0259,2024-07-25,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0260,2024-04-21,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0261,2024-01-20,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0262,2024-01-24,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0263,2024-10-27,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0264,2024-01-23,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0265,2024-11-30,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.0
+ORD0266,2023-10-10,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0267,2024-05-06,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.0
+ORD0268,2023-02-22,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0269,2023-08-25,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0270,2024-02-01,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0271,2023-04-21,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD0272,2024-07-15,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0273,2023-05-18,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0274,2023-01-18,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0275,2023-04-12,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0276,2024-09-06,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0277,2024-01-23,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0278,2023-01-14,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0279,2024-12-29,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0280,2024-09-18,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0281,2023-07-28,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0282,2023-08-18,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0283,2023-05-26,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0284,2024-09-07,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0285,2023-06-06,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0286,2023-03-03,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0287,2023-10-13,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0288,2024-08-06,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Ahafo,0.1
+ORD0289,2024-11-06,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0290,2023-11-04,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD0291,2023-11-11,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0292,2023-07-02,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0293,2024-08-10,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0294,2024-02-18,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Western North,0.1
+ORD0295,2024-02-16,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0296,2023-02-25,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0297,2023-03-03,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0298,2023-12-27,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0299,2024-02-09,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0300,2024-11-30,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0301,2023-03-28,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0302,2023-01-25,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD0303,2023-04-08,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD0304,2023-12-08,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Oti,0.0
+ORD0305,2023-06-01,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD0306,2024-09-11,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0307,2024-05-03,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0308,2023-08-03,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0309,2023-08-17,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0310,2024-06-16,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.1
+ORD0311,2023-04-07,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD0312,2023-02-04,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0313,2024-07-16,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0314,2024-04-18,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0315,2024-11-21,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD0316,2024-01-05,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0317,2023-11-24,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0318,2023-10-20,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD0319,2023-06-28,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0320,2023-07-12,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0321,2023-01-13,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD0322,2023-02-09,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0323,2024-10-30,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0324,2024-09-06,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0325,2024-09-09,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0326,2023-03-15,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD0327,2023-06-19,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD0328,2024-04-28,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0329,2023-08-22,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0330,2024-11-16,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Oti,0.1
+ORD0331,2023-09-18,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.1
+ORD0332,2023-03-11,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0333,2023-01-27,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.1
+ORD0334,2024-05-13,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.1
+ORD0335,2024-04-09,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD0336,2024-07-20,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0337,2023-07-15,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD0338,2023-11-08,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0339,2023-07-30,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Western,0.0
+ORD0340,2023-09-20,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0341,2024-12-05,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0342,2024-09-01,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0343,2024-03-16,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.0
+ORD0344,2023-11-05,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD0345,2024-05-02,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.0
+ORD0346,2023-12-25,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0347,2023-01-11,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0348,2023-03-17,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.1
+ORD0349,2024-06-03,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0350,2024-02-04,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0351,2023-11-15,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0352,2023-08-17,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0353,2023-09-23,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD0354,2023-01-09,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0355,2024-07-03,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.0
+ORD0356,2023-01-06,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0357,2023-08-25,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0358,2024-08-28,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0359,2024-05-25,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD0360,2023-02-18,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD0361,2023-10-08,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD0362,2023-10-14,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD0363,2024-01-31,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD0364,2023-11-04,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0365,2024-06-09,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0366,2024-03-04,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0367,2024-06-30,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD0368,2024-11-13,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0369,2024-06-08,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD0370,2024-06-10,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD0371,2023-03-20,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0372,2024-09-15,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD0373,2023-12-13,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0374,2023-02-05,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0375,2024-03-04,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0376,2024-04-09,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0377,2023-10-07,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0378,2024-10-13,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0379,2023-03-19,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD0380,2023-04-20,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0381,2024-12-13,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD0382,2023-02-14,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0383,2023-04-21,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Northern,0.0
+ORD0384,2024-05-20,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD0385,2023-09-04,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Western North,0.1
+ORD0386,2024-05-08,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0387,2023-12-14,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0388,2023-10-17,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0389,2023-06-08,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0390,2024-06-08,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.1
+ORD0391,2024-12-22,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0392,2023-04-27,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD0393,2024-04-16,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0394,2023-08-24,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0395,2024-12-29,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0396,2023-04-14,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD0397,2024-09-03,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0398,2024-10-25,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0399,2024-05-29,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0400,2024-04-23,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.1
+ORD0401,2024-03-14,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0402,2023-06-03,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD0403,2023-09-06,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Ashanti,0.0
+ORD0404,2024-07-10,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0405,2024-05-04,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0406,2024-01-02,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD0407,2024-02-07,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0408,2024-01-18,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0409,2024-05-08,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0410,2023-07-24,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0411,2024-12-01,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ahafo,0.1
+ORD0412,2023-06-01,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0413,2024-10-27,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD0414,2023-01-26,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0415,2023-01-24,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0416,2024-10-31,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD0417,2024-05-08,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD0418,2024-06-12,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.0
+ORD0419,2024-08-08,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0420,2023-10-16,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD0421,2024-06-12,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD0422,2024-04-18,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD0423,2024-07-05,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0424,2024-10-30,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD0425,2023-05-08,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0426,2024-05-22,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Oti,0.0
+ORD0427,2024-08-08,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD0428,2024-09-16,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD0429,2023-08-17,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0430,2023-08-08,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0431,2023-09-03,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD0432,2023-04-23,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0433,2023-11-18,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.0
+ORD0434,2023-01-16,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.1
+ORD0435,2023-11-04,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD0436,2024-02-01,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD0437,2023-07-05,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.1
+ORD0438,2023-11-23,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0439,2023-04-10,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD0440,2024-09-29,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0441,2023-01-12,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0442,2024-05-29,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0443,2024-12-26,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0444,2024-05-16,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0445,2023-07-28,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD0446,2024-04-02,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0447,2024-12-12,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD0448,2024-08-01,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Northern,0.0
+ORD0449,2023-01-22,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0450,2023-10-23,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0451,2023-08-20,Standard,Monthly,1000,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0452,2023-08-09,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0453,2023-01-12,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0454,2024-03-02,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD0455,2024-07-12,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0456,2023-04-06,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Western,0.0
+ORD0457,2024-05-25,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0458,2023-04-10,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD0459,2024-12-17,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.0
+ORD0460,2024-07-31,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Western,0.0
+ORD0461,2024-10-19,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0462,2023-12-19,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0463,2023-03-02,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0464,2023-02-09,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0465,2023-09-12,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD0466,2023-08-27,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD0467,2023-07-21,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD0468,2024-02-10,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0469,2024-02-21,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD0470,2023-09-27,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD0471,2024-05-05,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD0472,2024-02-24,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0473,2023-08-06,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Oti,0.1
+ORD0474,2023-12-01,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0475,2023-11-02,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.1
+ORD0476,2024-07-04,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0477,2024-06-22,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD0478,2023-04-16,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0479,2023-01-14,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0480,2023-06-21,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD0481,2024-07-03,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD0482,2023-07-11,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD0483,2023-05-22,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0484,2023-03-06,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.0
+ORD0485,2024-11-27,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.1
+ORD0486,2023-07-21,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0487,2023-10-29,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0488,2023-10-07,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0489,2023-02-22,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0490,2023-06-07,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0491,2023-09-07,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0492,2024-08-20,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0493,2023-08-05,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0494,2023-12-23,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD0495,2024-05-31,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0496,2023-06-17,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Bono,0.1
+ORD0497,2023-10-09,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD0498,2023-08-26,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0499,2024-01-31,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0500,2023-09-15,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD0501,2023-12-13,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.1
+ORD0502,2024-12-29,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.1
+ORD0503,2023-10-29,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD0504,2023-05-28,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0505,2024-11-21,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0506,2023-09-11,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0507,2024-10-08,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Western,0.0
+ORD0508,2023-06-14,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0509,2024-07-19,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0510,2023-10-19,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.0
+ORD0511,2023-11-04,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.0
+ORD0512,2024-04-02,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD0513,2024-11-10,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD0514,2023-09-10,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD0515,2024-12-15,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0516,2023-07-10,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD0517,2023-06-24,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0518,2024-12-30,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0519,2024-04-29,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.0
+ORD0520,2023-12-21,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0521,2023-02-19,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0522,2023-02-01,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0523,2023-10-28,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0524,2024-04-17,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0525,2024-06-23,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0526,2024-04-29,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0527,2024-04-09,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0528,2024-04-02,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0529,2023-11-24,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0530,2023-09-05,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Western,0.1
+ORD0531,2024-12-11,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0532,2023-04-01,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Oti,0.1
+ORD0533,2024-01-01,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0534,2023-12-21,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0535,2024-06-24,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Oti,0.1
+ORD0536,2023-03-22,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.0
+ORD0537,2023-02-03,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Western,0.0
+ORD0538,2024-09-09,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0539,2023-10-28,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western North,0.1
+ORD0540,2023-06-15,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0541,2023-06-30,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD0542,2023-09-01,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD0543,2024-05-19,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0544,2023-12-15,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.1
+ORD0545,2023-01-06,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0546,2023-10-26,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD0547,2024-07-03,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0548,2024-05-26,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD0549,2023-05-08,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Oti,0.0
+ORD0550,2024-06-29,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD0551,2024-03-23,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD0552,2024-08-16,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Western,0.0
+ORD0553,2023-09-17,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.0
+ORD0554,2023-09-14,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0555,2024-07-01,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0556,2023-12-17,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD0557,2024-06-08,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0558,2023-09-28,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0559,2023-12-11,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD0560,2024-11-21,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0561,2024-04-01,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0562,2024-11-07,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0563,2023-05-28,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD0564,2023-07-06,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0565,2024-08-27,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0566,2024-04-10,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.1
+ORD0567,2023-08-25,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD0568,2023-12-03,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0569,2024-09-03,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD0570,2023-11-10,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0571,2023-10-18,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Western,0.0
+ORD0572,2024-03-26,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0573,2024-05-03,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0574,2023-12-16,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD0575,2023-08-29,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Western,0.1
+ORD0576,2023-03-06,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Western,0.0
+ORD0577,2023-09-06,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD0578,2024-07-10,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD0579,2024-12-04,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD0580,2024-04-25,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0581,2024-11-15,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0582,2024-05-23,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0583,2023-03-25,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0584,2024-11-02,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0585,2024-10-02,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD0586,2023-03-27,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0587,2023-07-27,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0588,2023-09-20,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0589,2023-01-10,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0590,2023-01-02,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD0591,2023-02-07,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0592,2023-05-20,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD0593,2023-01-26,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0594,2023-08-14,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD0595,2024-11-21,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.1
+ORD0596,2023-10-04,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0597,2023-10-19,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD0598,2023-06-25,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.1
+ORD0599,2024-01-14,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0600,2024-06-07,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Ahafo,0.1
+ORD0601,2024-03-13,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.0
+ORD0602,2023-11-16,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0603,2023-09-30,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Western,0.1
+ORD0604,2024-01-24,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0605,2024-06-01,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0606,2024-06-29,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0607,2023-05-27,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0608,2024-08-10,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0609,2023-03-28,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Western,0.1
+ORD0610,2023-06-01,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0611,2023-06-23,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0612,2023-05-15,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0613,2023-10-13,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0614,2024-01-23,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD0615,2023-03-31,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.0
+ORD0616,2024-05-09,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0617,2023-01-26,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.0
+ORD0618,2024-05-14,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Northern,0.0
+ORD0619,2023-11-01,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD0620,2024-02-19,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0621,2024-02-19,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD0622,2024-05-18,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0623,2023-04-24,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0624,2023-05-20,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Bono,0.0
+ORD0625,2023-10-23,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0626,2023-07-19,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0627,2024-09-28,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.0
+ORD0628,2024-07-25,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD0629,2024-01-02,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0630,2023-03-11,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0631,2023-01-26,Basic,Annual,5400,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0632,2024-11-25,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0633,2023-07-15,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0634,2023-08-17,Basic,Annual,5400,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.1
+ORD0635,2024-05-27,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0636,2023-10-19,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0637,2024-07-18,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Bono,0.0
+ORD0638,2023-10-07,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0639,2024-01-24,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0640,2024-07-25,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0641,2024-03-14,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0642,2024-05-13,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western North,0.0
+ORD0643,2024-05-23,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0644,2023-04-17,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0645,2024-11-11,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0646,2023-04-11,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0647,2024-01-08,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0648,2023-08-21,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0649,2023-05-27,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0650,2024-04-07,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0651,2024-03-07,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0652,2023-04-17,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0653,2023-07-18,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0654,2023-12-09,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0655,2023-03-27,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0656,2023-06-05,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD0657,2023-06-11,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD0658,2024-06-05,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0659,2023-02-08,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.1
+ORD0660,2023-10-12,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD0661,2023-11-19,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0662,2024-07-05,Premium,Monthly,1500,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.0
+ORD0663,2023-08-29,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0664,2024-12-30,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0665,2024-08-14,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.0
+ORD0666,2023-09-07,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0667,2024-07-14,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0668,2024-11-01,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0669,2024-03-09,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.0
+ORD0670,2024-10-12,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ahafo,0.1
+ORD0671,2023-06-10,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.1
+ORD0672,2024-06-10,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0673,2024-07-17,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0674,2024-01-14,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD0675,2023-04-11,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0676,2023-04-06,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD0677,2023-01-24,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD0678,2024-03-25,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0679,2024-12-02,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0680,2024-04-07,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD0681,2024-01-13,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD0682,2024-04-25,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0683,2023-04-03,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD0684,2024-10-28,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0685,2023-07-24,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0686,2023-02-01,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.1
+ORD0687,2023-06-02,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0688,2023-05-09,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.0
+ORD0689,2024-08-23,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0690,2024-03-10,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD0691,2024-02-18,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD0692,2023-08-16,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD0693,2023-05-03,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD0694,2024-10-25,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0695,2024-01-20,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Oti,0.0
+ORD0696,2024-11-23,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0697,2023-09-30,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Oti,0.1
+ORD0698,2024-06-24,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0699,2024-05-02,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD0700,2024-02-10,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD0701,2023-04-02,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0702,2024-12-04,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0703,2023-09-28,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD0704,2023-08-03,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0705,2024-05-20,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0706,2023-05-06,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0707,2023-08-27,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD0708,2023-08-22,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0709,2023-03-31,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0710,2024-03-09,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0711,2023-02-11,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0712,2023-09-26,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD0713,2024-06-23,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0714,2023-04-14,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD0715,2023-06-19,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0716,2023-08-24,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0717,2023-08-12,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0718,2023-01-18,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0719,2024-04-23,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD0720,2023-01-07,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD0721,2023-03-04,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Eastern,0.0
+ORD0722,2024-12-08,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD0723,2023-03-16,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0724,2023-01-12,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0725,2023-05-03,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0726,2023-08-18,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0727,2024-11-11,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0728,2024-07-26,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0729,2023-02-18,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD0730,2023-04-18,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0731,2024-03-20,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0732,2024-08-08,Basic,Annual,5400,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.1
+ORD0733,2023-08-29,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD0734,2024-05-19,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD0735,2023-02-26,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0736,2024-02-16,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0737,2023-05-05,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD0738,2024-05-29,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0739,2024-03-23,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0740,2024-07-01,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD0741,2024-11-10,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD0742,2024-09-24,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0743,2023-03-15,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD0744,2024-06-13,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0745,2023-07-25,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0746,2023-09-09,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0747,2023-08-29,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0748,2023-05-10,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0749,2024-07-24,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0750,2024-09-25,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0751,2023-03-29,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD0752,2023-12-31,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0753,2024-09-20,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0754,2023-10-13,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0755,2023-03-21,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD0756,2024-02-29,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0757,2023-06-11,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD0758,2023-08-13,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0759,2023-05-05,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0760,2024-07-28,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0761,2024-12-10,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0762,2024-04-07,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0763,2024-12-12,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.1
+ORD0764,2023-05-14,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD0765,2024-12-14,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0766,2024-03-17,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD0767,2024-02-05,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Western,0.1
+ORD0768,2023-08-01,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD0769,2023-06-24,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0770,2024-03-02,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0771,2023-02-19,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0772,2024-05-01,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0773,2024-05-08,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0774,2023-03-31,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0775,2024-12-17,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD0776,2023-10-15,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0777,2023-04-30,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD0778,2024-03-24,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD0779,2023-07-15,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.0
+ORD0780,2024-05-05,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD0781,2024-01-28,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD0782,2023-07-18,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0783,2023-11-07,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0784,2024-03-24,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0785,2023-08-20,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0786,2024-08-22,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Eastern,0.0
+ORD0787,2024-06-20,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Upper East,0.1
+ORD0788,2023-03-15,Premium,Annual,16200,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD0789,2024-04-11,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0790,2024-04-26,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0791,2024-08-02,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD0792,2023-01-07,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD0793,2023-03-10,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Oti,0.0
+ORD0794,2023-08-28,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Bono,0.1
+ORD0795,2023-02-07,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD0796,2024-10-03,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD0797,2023-12-31,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.1
+ORD0798,2023-03-07,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0799,2024-04-30,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Ahafo,0.0
+ORD0800,2023-08-06,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.1
+ORD0801,2024-05-23,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0802,2023-08-30,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Western North,0.1
+ORD0803,2023-04-03,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Oti,0.0
+ORD0804,2024-06-23,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD0805,2024-03-01,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD0806,2023-10-22,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD0807,2024-09-06,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD0808,2024-10-31,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD0809,2023-10-12,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD0810,2024-05-08,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0811,2024-03-07,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0812,2024-02-15,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Western,0.1
+ORD0813,2024-06-12,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0814,2024-12-07,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0815,2023-08-19,Premium,Annual,16200,Eastern Ghana,Smart TV,Active,No,Northern,0.1
+ORD0816,2024-01-21,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD0817,2024-08-09,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0818,2024-04-14,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD0819,2023-06-23,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0820,2024-01-25,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD0821,2024-04-23,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0822,2023-07-18,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0823,2023-08-09,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0824,2024-03-27,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0825,2023-07-03,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD0826,2023-08-18,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0827,2024-01-07,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD0828,2023-09-03,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0829,2024-05-23,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Bono,0.0
+ORD0830,2023-07-17,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0831,2023-03-18,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD0832,2023-02-03,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0833,2024-04-29,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Western North,0.1
+ORD0834,2023-01-31,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0835,2023-11-17,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD0836,2024-06-23,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0837,2024-03-09,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0838,2023-01-21,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0839,2023-02-04,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0840,2024-03-19,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD0841,2024-01-05,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Oti,0.0
+ORD0842,2023-06-09,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD0843,2023-01-03,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0844,2024-03-10,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD0845,2023-10-10,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD0846,2023-12-05,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD0847,2024-03-14,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0848,2024-03-04,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0849,2024-12-13,Premium,Annual,16200,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD0850,2023-01-24,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Bono,0.1
+ORD0851,2023-08-06,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.1
+ORD0852,2023-01-06,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD0853,2024-02-17,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.0
+ORD0854,2024-08-09,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0855,2024-04-11,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0856,2023-02-01,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Ahafo,0.1
+ORD0857,2023-01-19,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD0858,2023-07-02,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD0859,2023-02-25,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.0
+ORD0860,2024-06-01,Standard,Monthly,1000,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD0861,2024-08-17,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Oti,0.1
+ORD0862,2023-08-05,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0863,2024-10-05,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Bono,0.0
+ORD0864,2024-05-27,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0865,2024-12-21,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD0866,2023-06-06,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0867,2023-01-12,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Eastern,0.0
+ORD0868,2023-05-20,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0869,2024-05-25,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD0870,2023-08-22,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD0871,2023-12-18,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Western,0.0
+ORD0872,2023-09-03,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD0873,2024-04-28,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0874,2023-08-28,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Ahafo,0.0
+ORD0875,2023-11-21,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD0876,2023-03-01,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.1
+ORD0877,2023-07-28,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD0878,2024-06-08,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Upper East,0.1
+ORD0879,2024-04-10,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Eastern,0.0
+ORD0880,2024-01-22,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0881,2024-09-21,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0882,2024-05-22,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Western North,0.1
+ORD0883,2024-08-30,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD0884,2024-05-11,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD0885,2023-07-24,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0886,2024-12-10,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0887,2024-10-02,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD0888,2023-10-18,Basic,Annual,5400,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.1
+ORD0889,2024-06-27,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ahafo,0.1
+ORD0890,2023-06-02,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD0891,2023-07-21,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0892,2023-10-05,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0893,2023-01-05,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD0894,2023-08-05,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD0895,2024-02-20,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Western,0.0
+ORD0896,2024-11-27,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD0897,2024-04-13,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0898,2023-12-14,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD0899,2024-05-20,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD0900,2024-04-09,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD0901,2024-07-03,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD0902,2023-07-13,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD0903,2024-12-11,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Ahafo,0.1
+ORD0904,2023-01-16,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Oti,0.1
+ORD0905,2024-10-29,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD0906,2023-04-03,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0907,2024-01-22,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD0908,2024-12-31,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD0909,2023-07-21,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0910,2023-07-04,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.1
+ORD0911,2023-10-06,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD0912,2023-12-12,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD0913,2023-05-22,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0914,2024-04-20,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD0915,2023-01-19,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0916,2024-06-13,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD0917,2023-06-07,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD0918,2023-03-29,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0919,2023-05-07,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD0920,2023-03-31,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD0921,2024-09-14,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0922,2023-01-06,Standard,Monthly,1000,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD0923,2023-09-21,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD0924,2024-06-14,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD0925,2023-10-15,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD0926,2023-11-23,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Upper East,0.1
+ORD0927,2024-04-29,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.1
+ORD0928,2024-03-25,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0929,2024-07-14,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Western,0.0
+ORD0930,2024-08-31,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Eastern,0.1
+ORD0931,2023-08-07,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD0932,2023-11-07,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD0933,2024-02-08,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Ashanti,0.0
+ORD0934,2024-05-15,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD0935,2023-05-18,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0936,2023-12-06,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Eastern,0.0
+ORD0937,2024-10-18,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD0938,2024-11-22,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD0939,2023-06-04,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Western,0.1
+ORD0940,2024-12-31,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0941,2023-10-21,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.0
+ORD0942,2024-05-19,Premium,Annual,16200,Southern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD0943,2024-11-24,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0944,2024-04-29,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD0945,2023-12-28,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0946,2023-04-28,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD0947,2023-08-01,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD0948,2024-08-11,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD0949,2023-02-07,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD0950,2023-07-18,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD0951,2023-07-04,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.0
+ORD0952,2023-03-11,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0953,2024-06-27,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD0954,2023-06-05,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD0955,2023-07-02,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD0956,2024-05-12,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Western,0.0
+ORD0957,2024-08-25,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Western,0.0
+ORD0958,2024-02-26,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0959,2024-12-25,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0960,2023-05-16,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD0961,2024-02-08,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD0962,2023-11-24,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD0963,2024-03-23,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD0964,2024-11-10,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD0965,2023-06-17,Basic,Annual,5400,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD0966,2023-05-20,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD0967,2024-08-29,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Western North,0.0
+ORD0968,2024-03-19,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Western,0.1
+ORD0969,2024-08-07,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD0970,2024-06-21,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD0971,2023-01-02,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD0972,2024-06-29,Basic,Annual,5400,Southern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD0973,2024-09-12,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Eastern,0.0
+ORD0974,2024-10-03,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Ashanti,0.0
+ORD0975,2023-12-06,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD0976,2023-05-06,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0977,2023-02-28,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD0978,2023-11-22,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD0979,2024-03-07,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD0980,2023-12-09,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD0981,2024-03-06,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Eastern,0.1
+ORD0982,2023-11-15,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0983,2023-10-22,Premium,Annual,16200,Eastern Ghana,Smart TV,Active,No,Bono,0.1
+ORD0984,2023-07-03,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD0985,2023-12-06,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD0986,2023-03-23,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD0987,2024-05-02,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0988,2024-11-18,Standard,Monthly,1000,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD0989,2023-03-12,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD0990,2023-05-30,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Western North,0.0
+ORD0991,2023-07-26,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD0992,2023-01-28,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD0993,2024-08-23,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Savannah,0.0
+ORD0994,2023-06-11,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD0995,2023-05-05,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.1
+ORD0996,2023-09-09,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD0997,2023-03-16,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD0998,2024-11-08,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.1
+ORD0999,2023-04-04,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1000,2024-04-21,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD1001,2023-12-16,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Upper East,0.1
+ORD1002,2023-08-04,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1003,2023-11-06,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1004,2023-07-01,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD1005,2024-12-29,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD1006,2023-06-20,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1007,2023-08-25,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1008,2023-11-20,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1009,2024-12-19,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1010,2024-11-13,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Eastern,0.1
+ORD1011,2023-03-04,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD1012,2023-11-08,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1013,2023-11-24,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD1014,2023-09-09,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.0
+ORD1015,2024-10-03,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Eastern,0.1
+ORD1016,2024-06-21,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD1017,2023-08-30,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1018,2023-10-12,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.0
+ORD1019,2023-10-26,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD1020,2023-03-23,Premium,Annual,16200,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1021,2023-04-30,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Eastern,0.0
+ORD1022,2023-01-05,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD1023,2024-07-18,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1024,2023-07-16,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1025,2023-07-12,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD1026,2024-06-09,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1027,2023-05-03,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1028,2024-02-27,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.1
+ORD1029,2024-01-11,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD1030,2023-07-10,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1031,2023-08-26,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1032,2023-04-24,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Eastern,0.0
+ORD1033,2023-09-21,Premium,Annual,16200,Northern Ghana,Smart TV,Active,No,Savannah,0.1
+ORD1034,2024-09-26,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1035,2023-02-04,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD1036,2023-10-02,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1037,2023-10-18,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1038,2023-08-15,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Upper East,0.1
+ORD1039,2024-04-26,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1040,2023-03-06,Standard,Monthly,1000,Eastern Ghana,Smart TV,Active,No,Western North,0.0
+ORD1041,2023-04-28,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD1042,2024-08-09,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD1043,2024-12-25,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Western,0.1
+ORD1044,2024-06-19,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Oti,0.1
+ORD1045,2024-11-29,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1046,2023-07-04,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1047,2023-11-18,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD1048,2024-07-09,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD1049,2024-04-08,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1050,2023-05-16,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1051,2024-07-15,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1052,2024-03-24,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1053,2023-06-27,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD1054,2024-12-26,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD1055,2023-11-09,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1056,2023-10-06,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1057,2023-01-10,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD1058,2024-03-02,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD1059,2023-12-06,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD1060,2024-11-21,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD1061,2023-08-02,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD1062,2024-07-18,Basic,Annual,5400,Southern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1063,2024-09-04,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Oti,0.1
+ORD1064,2024-03-10,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1065,2024-05-31,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.1
+ORD1066,2024-05-06,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1067,2024-08-24,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Oti,0.0
+ORD1068,2023-01-13,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1069,2023-08-09,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Oti,0.0
+ORD1070,2024-08-11,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1071,2023-11-25,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1072,2024-06-04,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD1073,2024-09-04,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Oti,0.1
+ORD1074,2023-09-23,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1075,2024-03-18,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1076,2024-12-16,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.0
+ORD1077,2023-01-21,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD1078,2024-03-23,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1079,2024-07-18,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1080,2023-10-16,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD1081,2024-03-08,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD1082,2024-12-16,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1083,2024-03-09,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD1084,2023-08-16,Basic,Annual,5400,Western Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1085,2023-07-19,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD1086,2023-09-24,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD1087,2023-05-28,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1088,2024-11-04,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.0
+ORD1089,2023-10-08,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD1090,2023-03-08,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD1091,2024-04-19,Standard,Monthly,1000,Eastern Ghana,Smart TV,Active,No,Western North,0.0
+ORD1092,2023-08-24,Basic,Annual,5400,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD1093,2023-01-04,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Eastern,0.0
+ORD1094,2024-08-25,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1095,2024-06-13,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1096,2023-02-09,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD1097,2023-02-12,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD1098,2024-10-13,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1099,2024-04-28,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1100,2023-01-24,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Eastern,0.0
+ORD1101,2023-05-15,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.1
+ORD1102,2024-08-01,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1103,2023-05-12,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1104,2024-08-14,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1105,2024-06-06,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD1106,2024-11-23,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1107,2024-07-26,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1108,2024-02-17,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD1109,2023-02-07,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1110,2024-05-06,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1111,2024-09-12,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1112,2024-05-15,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.0
+ORD1113,2024-05-12,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1114,2023-12-19,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Savannah,0.0
+ORD1115,2023-03-19,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD1116,2024-06-15,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Upper East,0.1
+ORD1117,2024-09-23,Basic,Monthly,500,Eastern Ghana,Smart TV,Active,No,Northern,0.0
+ORD1118,2023-10-12,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD1119,2023-11-03,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.0
+ORD1120,2023-04-14,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1121,2023-06-02,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1122,2023-08-05,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1123,2023-10-21,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1124,2023-12-18,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD1125,2024-12-22,Standard,Monthly,1000,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD1126,2024-06-16,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD1127,2024-07-15,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD1128,2024-05-03,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1129,2023-04-08,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD1130,2024-08-02,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1131,2024-01-27,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1132,2024-09-22,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1133,2023-09-20,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1134,2023-12-12,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD1135,2023-12-20,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1136,2024-11-19,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Western,0.1
+ORD1137,2023-07-13,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1138,2024-07-10,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1139,2024-01-20,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD1140,2024-03-03,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD1141,2024-11-15,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1142,2023-04-21,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1143,2024-09-16,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD1144,2024-11-10,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Eastern,0.1
+ORD1145,2023-12-23,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Oti,0.0
+ORD1146,2024-09-20,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1147,2024-03-03,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1148,2024-07-22,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Northern,0.0
+ORD1149,2023-07-01,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Ahafo,0.0
+ORD1150,2023-07-14,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Oti,0.0
+ORD1151,2023-02-28,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1152,2023-09-04,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD1153,2023-09-19,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1154,2023-03-30,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Northern,0.0
+ORD1155,2024-05-29,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD1156,2024-12-30,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD1157,2024-05-01,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Bono,0.1
+ORD1158,2023-05-31,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD1159,2024-12-12,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1160,2024-08-10,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1161,2024-04-15,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.1
+ORD1162,2023-05-10,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.1
+ORD1163,2024-06-15,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1164,2024-09-04,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1165,2023-10-22,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1166,2023-11-14,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1167,2024-03-22,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD1168,2024-01-11,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Western North,0.1
+ORD1169,2024-02-25,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD1170,2023-07-10,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1171,2024-07-02,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Western,0.1
+ORD1172,2024-06-25,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1173,2024-09-25,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD1174,2023-10-25,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1175,2023-11-07,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1176,2023-10-07,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1177,2024-04-15,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1178,2023-12-07,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1179,2024-08-18,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1180,2023-06-07,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1181,2023-12-07,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.0
+ORD1182,2024-07-05,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.0
+ORD1183,2023-09-17,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1184,2024-02-17,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western North,0.0
+ORD1185,2023-09-20,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD1186,2023-12-11,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Western,0.0
+ORD1187,2023-12-23,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.0
+ORD1188,2024-10-06,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1189,2024-06-11,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1190,2024-07-23,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD1191,2024-09-17,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.0
+ORD1192,2023-10-21,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Western,0.0
+ORD1193,2024-11-09,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Bono,0.1
+ORD1194,2023-08-10,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1195,2024-12-24,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.1
+ORD1196,2024-08-24,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD1197,2024-10-18,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1198,2024-04-06,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD1199,2024-11-08,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1200,2024-01-12,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD1201,2024-08-08,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Western,0.1
+ORD1202,2023-05-23,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1203,2023-07-09,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD1204,2024-12-23,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD1205,2023-10-18,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Northern,0.1
+ORD1206,2023-03-31,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1207,2023-01-19,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD1208,2023-04-27,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1209,2024-12-07,Standard,Monthly,1000,Western Ghana,Smart TV,Active,No,Eastern,0.0
+ORD1210,2024-06-07,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1211,2023-11-19,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD1212,2023-11-20,Basic,Monthly,500,Eastern Ghana,Smart TV,Active,No,Western North,0.0
+ORD1213,2024-08-22,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1214,2024-01-21,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD1215,2024-10-16,Premium,Annual,16200,Northern Ghana,Smart TV,Active,No,Upper East,0.1
+ORD1216,2023-02-15,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1217,2023-02-05,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD1218,2024-12-31,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD1219,2023-06-18,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1220,2024-03-26,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1221,2023-08-06,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Eastern,0.0
+ORD1222,2023-09-25,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD1223,2023-02-05,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD1224,2023-08-07,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1225,2024-11-07,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD1226,2024-04-16,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.0
+ORD1227,2023-05-19,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1228,2024-09-03,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1229,2024-07-08,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1230,2024-08-09,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1231,2024-09-10,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD1232,2024-10-17,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD1233,2024-08-22,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD1234,2024-05-07,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1235,2024-03-07,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1236,2023-08-20,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD1237,2024-05-01,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD1238,2023-04-24,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1239,2023-12-25,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1240,2024-02-27,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1241,2023-02-04,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1242,2023-02-19,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD1243,2023-01-06,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD1244,2023-11-03,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1245,2024-09-21,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1246,2023-04-23,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Upper East,0.1
+ORD1247,2023-12-28,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1248,2024-11-26,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Northern,0.0
+ORD1249,2024-12-11,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1250,2024-05-12,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD1251,2023-08-22,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1252,2024-07-03,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1253,2023-11-02,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Upper East,0.1
+ORD1254,2024-12-13,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1255,2024-12-02,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1256,2023-06-25,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1257,2024-05-08,Standard,Annual,10800,Southern Ghana,Smart TV,Active,No,Western,0.1
+ORD1258,2024-08-24,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1259,2024-09-01,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1260,2024-08-10,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD1261,2023-06-17,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.0
+ORD1262,2023-03-01,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Oti,0.0
+ORD1263,2024-08-29,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1264,2024-05-15,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD1265,2023-10-09,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.1
+ORD1266,2023-04-30,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD1267,2024-01-15,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1268,2023-04-27,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1269,2024-11-09,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1270,2024-03-19,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD1271,2023-12-21,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.0
+ORD1272,2024-06-13,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.0
+ORD1273,2024-01-04,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.0
+ORD1274,2024-01-23,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD1275,2024-03-08,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1276,2024-12-20,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1277,2024-07-15,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1278,2023-07-07,Premium,Monthly,1500,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1279,2023-05-11,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD1280,2024-07-27,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1281,2024-06-19,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1282,2023-06-09,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1283,2024-04-16,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Bono,0.1
+ORD1284,2023-08-25,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Western,0.0
+ORD1285,2024-12-30,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1286,2024-09-18,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1287,2023-06-14,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Ahafo,0.1
+ORD1288,2023-10-30,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Western,0.0
+ORD1289,2024-09-12,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD1290,2023-03-19,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD1291,2023-01-14,Standard,Monthly,1000,Western Ghana,Smart TV,Active,No,Eastern,0.0
+ORD1292,2023-01-31,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1293,2023-05-24,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1294,2023-06-04,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Oti,0.0
+ORD1295,2024-10-24,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Western,0.0
+ORD1296,2023-02-06,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1297,2024-06-18,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Eastern,0.1
+ORD1298,2024-01-22,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Bono,0.1
+ORD1299,2024-12-04,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1300,2023-05-22,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1301,2023-07-22,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD1302,2024-06-06,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Savannah,0.0
+ORD1303,2023-09-17,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1304,2024-01-21,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD1305,2023-01-07,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1306,2024-07-02,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Eastern,0.0
+ORD1307,2023-08-24,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1308,2023-04-24,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD1309,2024-01-31,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1310,2023-03-03,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD1311,2023-11-24,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1312,2023-08-26,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1313,2024-05-23,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1314,2024-12-16,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1315,2023-05-12,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1316,2024-08-31,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1317,2023-06-11,Premium,Monthly,1500,Eastern Ghana,Desktop,Active,No,Northern,0.0
+ORD1318,2024-08-12,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1319,2024-09-23,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Western,0.1
+ORD1320,2023-11-15,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD1321,2023-07-19,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1322,2023-12-03,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1323,2023-11-01,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD1324,2024-07-24,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1325,2024-07-09,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1326,2024-12-14,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1327,2023-02-10,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD1328,2024-09-14,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1329,2023-01-10,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1330,2023-01-14,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Upper East,0.1
+ORD1331,2024-05-05,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD1332,2023-01-21,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Bono,0.1
+ORD1333,2023-05-03,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD1334,2023-12-03,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD1335,2023-08-26,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD1336,2023-06-14,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD1337,2024-01-22,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD1338,2023-10-22,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1339,2023-07-22,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1340,2024-09-09,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1341,2023-07-01,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Western,0.1
+ORD1342,2023-07-24,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1343,2023-06-04,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1344,2024-09-26,Premium,Monthly,1500,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.0
+ORD1345,2023-06-06,Premium,Annual,16200,Southern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1346,2023-05-13,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.1
+ORD1347,2023-12-01,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1348,2023-03-24,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1349,2024-06-12,Standard,Monthly,1000,Western Ghana,Smart TV,Active,No,Western,0.0
+ORD1350,2023-01-06,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD1351,2023-02-15,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1352,2024-02-27,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1353,2024-09-18,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1354,2024-07-15,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1355,2023-02-05,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1356,2023-09-21,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1357,2024-07-25,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1358,2024-09-06,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1359,2023-12-23,Premium,Annual,16200,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD1360,2023-03-31,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD1361,2023-06-18,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ahafo,0.1
+ORD1362,2024-04-05,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Western,0.0
+ORD1363,2024-03-05,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1364,2024-09-19,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1365,2023-05-18,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1366,2024-06-06,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD1367,2023-03-08,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.1
+ORD1368,2024-03-11,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1369,2023-12-01,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Western,0.0
+ORD1370,2023-02-01,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1371,2024-01-19,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD1372,2024-07-20,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1373,2024-03-01,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD1374,2023-04-10,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD1375,2023-07-28,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1376,2023-12-02,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD1377,2023-10-27,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1378,2023-01-28,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1379,2023-03-03,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD1380,2023-04-14,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD1381,2024-06-19,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD1382,2023-08-17,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1383,2023-07-08,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1384,2024-02-22,Basic,Monthly,500,Eastern Ghana,Smart TV,Active,No,Eastern,0.0
+ORD1385,2024-04-25,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD1386,2024-10-01,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1387,2023-08-05,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD1388,2023-12-07,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1389,2023-04-26,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Eastern,0.0
+ORD1390,2024-11-09,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.0
+ORD1391,2023-04-28,Basic,Monthly,500,Eastern Ghana,Smart TV,Active,No,Western North,0.0
+ORD1392,2024-02-04,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1393,2023-05-22,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD1394,2023-02-05,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1395,2023-01-17,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD1396,2024-04-26,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1397,2023-07-14,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1398,2024-08-13,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1399,2023-10-22,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.1
+ORD1400,2024-10-25,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD1401,2023-12-04,Basic,Monthly,500,Eastern Ghana,Smart TV,Active,No,Western North,0.0
+ORD1402,2024-10-09,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD1403,2024-06-23,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1404,2024-10-31,Premium,Annual,16200,Southern Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1405,2023-04-24,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.1
+ORD1406,2023-02-09,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD1407,2023-11-15,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Western North,0.1
+ORD1408,2023-11-22,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1409,2024-09-24,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1410,2023-02-27,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Bono,0.0
+ORD1411,2024-04-15,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1412,2024-12-31,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1413,2024-11-10,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD1414,2024-05-31,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1415,2023-01-12,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1416,2024-04-13,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD1417,2024-12-24,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1418,2024-08-15,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1419,2023-03-24,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1420,2024-10-09,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1421,2024-06-02,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD1422,2023-07-06,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.0
+ORD1423,2023-12-12,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD1424,2023-02-04,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1425,2023-12-02,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD1426,2024-08-27,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1427,2024-09-01,Basic,Monthly,500,Eastern Ghana,Smart TV,Active,No,Bono,0.0
+ORD1428,2024-06-22,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1429,2023-07-28,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Upper East,0.1
+ORD1430,2024-07-23,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.0
+ORD1431,2024-01-27,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1432,2023-03-03,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD1433,2023-07-12,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1434,2024-08-05,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD1435,2024-12-14,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1436,2023-04-11,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Eastern,0.1
+ORD1437,2024-09-03,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1438,2023-05-08,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD1439,2023-10-20,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1440,2023-07-19,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1441,2024-04-01,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1442,2023-11-02,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1443,2023-04-03,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1444,2024-08-31,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD1445,2023-08-10,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1446,2023-05-01,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1447,2023-09-20,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1448,2023-05-15,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1449,2024-09-19,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1450,2024-09-01,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1451,2023-05-14,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1452,2023-08-13,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD1453,2023-02-04,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1454,2024-03-17,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ahafo,0.1
+ORD1455,2023-11-24,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD1456,2023-09-06,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Savannah,0.0
+ORD1457,2024-04-10,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1458,2024-12-24,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Oti,0.1
+ORD1459,2023-05-02,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Eastern,0.0
+ORD1460,2024-08-26,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1461,2024-12-28,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD1462,2023-05-15,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Western,0.1
+ORD1463,2023-12-04,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD1464,2024-03-12,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1465,2023-08-13,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD1466,2023-12-30,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1467,2024-03-25,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1468,2024-09-21,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD1469,2024-10-10,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.1
+ORD1470,2023-06-27,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1471,2024-06-11,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Ahafo,0.0
+ORD1472,2024-11-28,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.0
+ORD1473,2023-12-25,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1474,2023-09-15,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1475,2024-09-27,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1476,2024-11-05,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1477,2024-10-29,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1478,2024-03-05,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1479,2024-09-17,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1480,2023-03-29,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1481,2023-09-05,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1482,2024-12-09,Premium,Annual,16200,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1483,2024-06-20,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western North,0.1
+ORD1484,2023-07-04,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1485,2023-04-17,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1486,2024-08-30,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD1487,2024-08-17,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1488,2023-03-02,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Central,0.0
+ORD1489,2023-02-04,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1490,2023-10-22,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1491,2023-08-23,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Oti,0.0
+ORD1492,2023-10-03,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD1493,2024-06-22,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1494,2023-06-09,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD1495,2024-08-23,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD1496,2024-07-23,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1497,2023-07-06,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD1498,2023-06-03,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1499,2024-03-11,Basic,Monthly,500,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1500,2023-07-08,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.0
+ORD1501,2023-08-04,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD1502,2024-05-04,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1503,2024-04-14,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD1504,2023-03-13,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.0
+ORD1505,2023-01-11,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1506,2023-11-12,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1507,2023-12-16,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1508,2023-03-18,Premium,Monthly,1500,Western Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1509,2024-11-05,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Oti,0.1
+ORD1510,2023-07-11,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1511,2024-09-28,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD1512,2024-09-25,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1513,2024-11-23,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD1514,2023-07-15,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Ahafo,0.1
+ORD1515,2023-04-05,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1516,2024-05-21,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD1517,2024-02-16,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1518,2023-10-13,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1519,2024-02-27,Premium,Annual,16200,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD1520,2024-01-08,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1521,2024-05-20,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1522,2024-05-06,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1523,2024-11-24,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD1524,2024-10-12,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1525,2023-01-07,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD1526,2024-10-25,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1527,2024-06-03,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Western,0.1
+ORD1528,2024-10-27,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1529,2023-07-14,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Western,0.1
+ORD1530,2024-06-25,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD1531,2023-03-09,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD1532,2024-04-25,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1533,2023-05-14,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Ahafo,0.0
+ORD1534,2024-04-12,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1535,2023-06-08,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Western North,0.1
+ORD1536,2023-03-29,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.0
+ORD1537,2023-06-24,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1538,2023-09-19,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD1539,2023-03-20,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD1540,2024-10-02,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD1541,2024-03-15,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1542,2023-10-06,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.1
+ORD1543,2023-12-22,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1544,2024-03-03,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1545,2023-03-04,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD1546,2024-02-03,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD1547,2023-04-12,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1548,2023-01-07,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1549,2024-10-10,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD1550,2024-09-17,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1551,2023-05-08,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD1552,2023-06-26,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1553,2024-07-02,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1554,2024-03-23,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD1555,2023-02-07,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Northern,0.0
+ORD1556,2023-07-24,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Ahafo,0.1
+ORD1557,2023-07-04,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD1558,2024-03-24,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Eastern,0.1
+ORD1559,2023-09-22,Basic,Annual,5400,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.1
+ORD1560,2024-06-22,Standard,Monthly,1000,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD1561,2023-01-08,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1562,2023-10-27,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1563,2024-08-01,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1564,2024-05-24,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1565,2024-06-10,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Western,0.1
+ORD1566,2024-03-06,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Western,0.1
+ORD1567,2023-08-25,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD1568,2023-01-09,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Western,0.1
+ORD1569,2024-04-16,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1570,2023-03-17,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Oti,0.0
+ORD1571,2023-10-23,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1572,2023-02-17,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1573,2023-06-16,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD1574,2023-05-20,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Oti,0.1
+ORD1575,2023-05-28,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1576,2023-06-21,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD1577,2024-11-22,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1578,2023-08-22,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.1
+ORD1579,2023-12-14,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD1580,2023-07-10,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1581,2024-03-11,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD1582,2023-10-29,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD1583,2024-03-23,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1584,2023-12-21,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1585,2023-01-24,Standard,Monthly,1000,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.0
+ORD1586,2024-03-04,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1587,2024-08-13,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1588,2023-06-11,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1589,2023-04-21,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1590,2024-12-12,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.0
+ORD1591,2024-07-19,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1592,2023-11-30,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1593,2024-08-24,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD1594,2023-04-04,Standard,Monthly,1000,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD1595,2024-09-14,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.1
+ORD1596,2024-07-01,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD1597,2024-09-03,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Western,0.1
+ORD1598,2023-11-18,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1599,2024-11-02,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1600,2023-08-03,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1601,2024-01-06,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1602,2024-01-17,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1603,2024-03-06,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD1604,2023-06-24,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Oti,0.1
+ORD1605,2024-04-27,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1606,2024-02-25,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1607,2023-01-02,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Ahafo,0.0
+ORD1608,2023-05-10,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.1
+ORD1609,2024-06-21,Premium,Annual,16200,Eastern Ghana,Smart TV,Active,No,Eastern,0.1
+ORD1610,2024-06-19,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Oti,0.0
+ORD1611,2024-12-11,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1612,2024-01-27,Standard,Monthly,1000,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD1613,2024-04-08,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1614,2023-05-04,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1615,2023-02-16,Standard,Annual,10800,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD1616,2024-07-07,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1617,2023-02-21,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1618,2024-08-19,Premium,Annual,16200,Southern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1619,2024-09-12,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.1
+ORD1620,2024-05-12,Premium,Annual,16200,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.1
+ORD1621,2023-03-09,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1622,2024-08-16,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1623,2023-11-19,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Western,0.0
+ORD1624,2023-02-18,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1625,2023-10-02,Basic,Monthly,500,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.0
+ORD1626,2023-05-23,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Savannah,0.0
+ORD1627,2024-11-14,Basic,Annual,5400,Southern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1628,2024-06-14,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1629,2023-08-26,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western North,0.1
+ORD1630,2023-11-10,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Western,0.1
+ORD1631,2023-08-07,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1632,2024-11-07,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1633,2023-10-25,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.1
+ORD1634,2023-09-08,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1635,2024-01-03,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD1636,2023-01-06,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD1637,2024-06-28,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.1
+ORD1638,2023-12-28,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1639,2024-04-20,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD1640,2023-12-29,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1641,2023-03-27,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1642,2023-12-23,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1643,2023-06-14,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD1644,2023-03-12,Standard,Monthly,1000,Western Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1645,2024-09-18,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1646,2024-04-02,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1647,2023-06-02,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1648,2023-09-26,Standard,Annual,10800,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD1649,2024-10-16,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD1650,2023-09-03,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD1651,2024-07-08,Premium,Monthly,1500,Southern Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1652,2023-05-13,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1653,2024-04-02,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Western,0.0
+ORD1654,2023-07-22,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1655,2023-07-27,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1656,2023-04-02,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Western,0.0
+ORD1657,2023-12-04,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD1658,2024-03-27,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Western North,0.1
+ORD1659,2023-09-03,Premium,Annual,16200,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1660,2023-02-04,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD1661,2024-02-05,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Ahafo,0.1
+ORD1662,2024-12-22,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD1663,2023-12-14,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1664,2024-09-06,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.0
+ORD1665,2023-05-25,Standard,Annual,10800,Southern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1666,2024-06-22,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1667,2024-02-05,Premium,Annual,16200,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD1668,2023-05-19,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1669,2024-07-20,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1670,2023-06-05,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1671,2023-11-25,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1672,2024-07-30,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1673,2024-09-26,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1674,2023-10-22,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.1
+ORD1675,2024-08-09,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Western,0.0
+ORD1676,2023-08-03,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Western,0.0
+ORD1677,2023-04-25,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1678,2024-08-01,Premium,Annual,16200,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD1679,2023-09-07,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Western,0.1
+ORD1680,2024-03-10,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Northern,0.0
+ORD1681,2023-08-02,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Bono,0.1
+ORD1682,2023-02-17,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1683,2023-10-12,Premium,Monthly,1500,Western Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1684,2024-02-24,Standard,Monthly,1000,Northern Ghana,Smart TV,Active,No,Upper East,0.0
+ORD1685,2024-06-30,Basic,Monthly,500,Southern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1686,2023-02-02,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD1687,2024-10-13,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD1688,2023-03-19,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1689,2023-01-22,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD1690,2024-03-20,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1691,2023-09-28,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.1
+ORD1692,2024-01-15,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD1693,2024-02-15,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1694,2024-09-18,Premium,Monthly,1500,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.0
+ORD1695,2023-09-18,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1696,2023-02-19,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1697,2023-07-29,Premium,Monthly,1500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1698,2024-02-10,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Eastern,0.0
+ORD1699,2024-09-22,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1700,2024-09-11,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1701,2023-12-03,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1702,2024-04-05,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1703,2023-02-26,Premium,Monthly,1500,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.0
+ORD1704,2024-11-22,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.1
+ORD1705,2024-10-21,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD1706,2024-03-20,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD1707,2024-11-30,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1708,2024-12-28,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Savannah,0.0
+ORD1709,2023-08-20,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD1710,2024-09-02,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1711,2024-11-05,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD1712,2024-06-08,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD1713,2024-07-26,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD1714,2024-03-14,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1715,2024-03-05,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Oti,0.0
+ORD1716,2023-08-03,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1717,2023-05-19,Premium,Monthly,1500,Northern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1718,2023-05-15,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1719,2023-07-18,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Greater Accra,0.0
+ORD1720,2023-04-19,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Ahafo,0.1
+ORD1721,2023-12-15,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD1722,2024-07-03,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western North,0.0
+ORD1723,2023-06-20,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1724,2024-09-03,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Oti,0.1
+ORD1725,2023-05-21,Standard,Annual,10800,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1726,2023-03-17,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1727,2024-12-26,Standard,Monthly,1000,Western Ghana,Smart TV,Active,No,Western,0.0
+ORD1728,2023-10-07,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1729,2023-04-07,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1730,2023-05-28,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD1731,2023-01-03,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.0
+ORD1732,2023-11-28,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1733,2024-02-11,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1734,2023-08-06,Standard,Annual,10800,Eastern Ghana,Smart TV,Active,No,Western North,0.1
+ORD1735,2023-01-14,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Bono,0.0
+ORD1736,2024-01-18,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD1737,2023-09-28,Standard,Monthly,1000,Eastern Ghana,Smart TV,Active,No,Northern,0.0
+ORD1738,2023-01-18,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1739,2023-10-13,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.0
+ORD1740,2024-01-01,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Bono,0.1
+ORD1741,2024-05-31,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD1742,2024-11-26,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1743,2023-01-19,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1744,2023-06-29,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1745,2023-01-25,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1746,2023-06-12,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1747,2023-01-30,Basic,Monthly,500,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD1748,2024-12-13,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Central,0.0
+ORD1749,2024-11-25,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD1750,2023-05-26,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1751,2023-10-30,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1752,2024-11-21,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.0
+ORD1753,2024-05-16,Standard,Monthly,1000,Southern Ghana,Smart TV,Active,No,Ashanti,0.0
+ORD1754,2024-08-08,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD1755,2023-03-18,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD1756,2024-06-03,Standard,Annual,10800,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1757,2024-06-25,Premium,Monthly,1500,Western Ghana,Smart TV,Active,No,Oti,0.0
+ORD1758,2024-12-30,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1759,2024-07-26,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD1760,2023-03-16,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1761,2023-03-03,Premium,Monthly,1500,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.0
+ORD1762,2023-08-30,Standard,Annual,10800,Western Ghana,Smart TV,Active,No,Western,0.1
+ORD1763,2024-03-09,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.1
+ORD1764,2024-01-24,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD1765,2024-08-17,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Ashanti,0.0
+ORD1766,2024-12-13,Standard,Monthly,1000,Western Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1767,2024-12-08,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1768,2024-12-17,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1769,2024-12-23,Standard,Annual,10800,Southern Ghana,Smart TV,Active,No,Greater Accra,0.1
+ORD1770,2024-02-03,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1771,2023-11-15,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Northern,0.0
+ORD1772,2024-11-01,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1773,2024-07-16,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Volta,0.1
+ORD1774,2024-02-27,Basic,Monthly,500,Northern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD1775,2023-01-04,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1776,2023-09-14,Standard,Annual,10800,Southern Ghana,Desktop,Cancelled,Yes,Central,0.1
+ORD1777,2023-10-20,Basic,Annual,5400,Eastern Ghana,Smart TV,Active,No,Northern,0.1
+ORD1778,2024-01-10,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1779,2023-02-23,Premium,Annual,16200,Eastern Ghana,Smart TV,Active,No,Bono,0.1
+ORD1780,2023-07-09,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1781,2023-09-09,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1782,2023-08-07,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD1783,2024-01-02,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.0
+ORD1784,2023-12-02,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1785,2024-06-07,Standard,Monthly,1000,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.0
+ORD1786,2024-01-01,Standard,Annual,10800,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.1
+ORD1787,2024-03-15,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.0
+ORD1788,2024-01-18,Basic,Monthly,500,Southern Ghana,Smart TV,Active,No,Western,0.0
+ORD1789,2023-01-22,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD1790,2023-02-02,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1791,2024-07-16,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD1792,2024-03-03,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1793,2023-06-30,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1794,2024-07-02,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1795,2023-10-30,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1796,2024-03-30,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1797,2024-05-09,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1798,2024-10-31,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.1
+ORD1799,2023-09-10,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD1800,2024-04-19,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1801,2023-06-15,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.0
+ORD1802,2024-12-27,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1803,2024-01-25,Standard,Monthly,1000,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD1804,2024-07-19,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1805,2024-01-12,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1806,2023-08-05,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD1807,2023-08-04,Basic,Monthly,500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1808,2024-03-26,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.1
+ORD1809,2024-05-06,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1810,2023-05-07,Premium,Annual,16200,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD1811,2024-06-08,Premium,Annual,16200,Western Ghana,Mobile,Cancelled,Yes,Ashanti,0.1
+ORD1812,2023-06-09,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD1813,2023-12-18,Premium,Annual,16200,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD1814,2024-12-12,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1815,2024-04-02,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1816,2023-11-02,Basic,Annual,5400,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD1817,2024-05-04,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD1818,2024-10-25,Premium,Monthly,1500,Eastern Ghana,Smart TV,Active,No,Eastern,0.0
+ORD1819,2023-09-23,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1820,2024-06-28,Standard,Annual,10800,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1821,2024-07-26,Premium,Annual,16200,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1822,2023-05-20,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1823,2023-06-06,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.0
+ORD1824,2023-10-18,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Northern,0.0
+ORD1825,2023-12-11,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD1826,2023-12-11,Standard,Annual,10800,Southern Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1827,2023-02-04,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1828,2023-09-25,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD1829,2023-10-14,Standard,Monthly,1000,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.0
+ORD1830,2024-01-15,Standard,Monthly,1000,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD1831,2023-06-26,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Eastern,0.1
+ORD1832,2024-08-09,Basic,Monthly,500,Eastern Ghana,Mobile,Cancelled,Yes,Bono,0.0
+ORD1833,2024-11-01,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1834,2023-09-03,Basic,Monthly,500,Northern Ghana,Smart TV,Active,No,Volta,0.0
+ORD1835,2024-08-07,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1836,2024-04-03,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.0
+ORD1837,2024-09-06,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.0
+ORD1838,2023-02-24,Basic,Annual,5400,Eastern Ghana,Mobile,Cancelled,Yes,Northern,0.1
+ORD1839,2024-11-10,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1840,2024-01-04,Premium,Annual,16200,Northern Ghana,Smart TV,Active,No,Savannah,0.1
+ORD1841,2024-01-11,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Bono,0.0
+ORD1842,2023-12-09,Basic,Annual,5400,Western Ghana,Smart TV,Active,No,Ahafo,0.1
+ORD1843,2023-01-18,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1844,2023-11-29,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Upper East,0.1
+ORD1845,2023-05-26,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1846,2023-04-27,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.1
+ORD1847,2024-12-28,Standard,Annual,10800,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.1
+ORD1848,2023-11-14,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ahafo,0.1
+ORD1849,2024-12-23,Basic,Annual,5400,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1850,2023-11-06,Standard,Monthly,1000,Southern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1851,2024-03-26,Premium,Monthly,1500,Northern Ghana,Desktop,Cancelled,Yes,Savannah,0.0
+ORD1852,2023-07-18,Standard,Monthly,1000,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1853,2023-07-16,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Ahafo,0.0
+ORD1854,2023-08-10,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1855,2023-07-01,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Oti,0.1
+ORD1856,2023-04-04,Premium,Annual,16200,Eastern Ghana,Smart TV,Active,No,Northern,0.1
+ORD1857,2023-02-03,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1858,2024-02-26,Premium,Monthly,1500,Northern Ghana,Mobile,Cancelled,Yes,Savannah,0.0
+ORD1859,2023-05-10,Basic,Monthly,500,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.0
+ORD1860,2024-10-30,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD1861,2023-01-11,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.1
+ORD1862,2023-04-17,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1863,2023-12-10,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1864,2024-12-20,Premium,Monthly,1500,Northern Ghana,Desktop,Active,No,Volta,0.0
+ORD1865,2024-02-11,Standard,Monthly,1000,Eastern Ghana,Desktop,Cancelled,Yes,Western North,0.0
+ORD1866,2024-03-07,Basic,Monthly,500,Western Ghana,Smart TV,Active,No,Western,0.0
+ORD1867,2024-02-03,Basic,Annual,5400,Northern Ghana,Desktop,Cancelled,Yes,Upper East,0.1
+ORD1868,2023-09-03,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1869,2023-03-24,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Western North,0.0
+ORD1870,2024-06-18,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Ashanti,0.1
+ORD1871,2024-07-30,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1872,2023-11-17,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD1873,2024-10-02,Standard,Monthly,1000,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD1874,2024-02-24,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1875,2023-11-13,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western North,0.1
+ORD1876,2024-04-23,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1877,2024-09-24,Standard,Annual,10800,Southern Ghana,Smart TV,Active,No,Central,0.1
+ORD1878,2023-03-06,Premium,Monthly,1500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1879,2023-08-05,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Savannah,0.1
+ORD1880,2023-03-25,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1881,2023-08-27,Basic,Annual,5400,Northern Ghana,Smart TV,Active,No,Ashanti,0.1
+ORD1882,2023-10-29,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1883,2023-04-23,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Bono,0.1
+ORD1884,2024-04-05,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1885,2024-01-08,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD1886,2024-05-22,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Western North,0.0
+ORD1887,2023-11-01,Premium,Monthly,1500,Southern Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1888,2024-09-25,Basic,Annual,5400,Southern Ghana,Mobile,Active,No,Central,0.1
+ORD1889,2023-03-19,Premium,Annual,16200,Northern Ghana,Smart TV,Active,No,Savannah,0.1
+ORD1890,2023-08-30,Basic,Monthly,500,Northern Ghana,Desktop,Active,No,Savannah,0.0
+ORD1891,2023-05-23,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD1892,2024-02-22,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1893,2024-12-04,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Western North,0.1
+ORD1894,2023-07-14,Standard,Monthly,1000,Western Ghana,Smart TV,Active,No,Greater Accra,0.0
+ORD1895,2023-05-27,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1896,2024-05-27,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Northern,0.0
+ORD1897,2023-06-27,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.0
+ORD1898,2024-09-12,Basic,Annual,5400,Eastern Ghana,Desktop,Cancelled,Yes,Bono,0.1
+ORD1899,2024-11-07,Premium,Annual,16200,Western Ghana,Smart TV,Active,No,Western,0.1
+ORD1900,2023-08-05,Basic,Annual,5400,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.1
+ORD1901,2023-11-19,Basic,Annual,5400,Eastern Ghana,Desktop,Active,No,Western North,0.1
+ORD1902,2024-08-17,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD1903,2023-06-15,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD1904,2024-11-04,Premium,Annual,16200,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD1905,2024-03-08,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1906,2024-07-31,Basic,Monthly,500,Western Ghana,Desktop,Active,No,Western,0.0
+ORD1907,2023-01-22,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Ashanti,0.1
+ORD1908,2024-08-22,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD1909,2023-08-02,Premium,Monthly,1500,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.0
+ORD1910,2024-12-14,Standard,Monthly,1000,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1911,2024-02-13,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Western,0.1
+ORD1912,2024-03-05,Standard,Monthly,1000,Western Ghana,Smart TV,Cancelled,Yes,Eastern,0.0
+ORD1913,2024-04-14,Premium,Annual,16200,Eastern Ghana,Mobile,Cancelled,Yes,Eastern,0.1
+ORD1914,2023-04-06,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD1915,2023-12-01,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Savannah,0.1
+ORD1916,2024-05-14,Premium,Monthly,1500,Southern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.0
+ORD1917,2024-06-23,Basic,Annual,5400,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1918,2024-01-11,Standard,Annual,10800,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.1
+ORD1919,2024-05-11,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.1
+ORD1920,2023-12-13,Premium,Annual,16200,Southern Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1921,2023-11-15,Premium,Monthly,1500,Southern Ghana,Desktop,Cancelled,Yes,Greater Accra,0.0
+ORD1922,2024-07-20,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Greater Accra,0.1
+ORD1923,2024-04-02,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Bono,0.1
+ORD1924,2023-02-10,Standard,Monthly,1000,Western Ghana,Desktop,Active,No,Ahafo,0.0
+ORD1925,2024-01-25,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD1926,2023-01-19,Basic,Monthly,500,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1927,2024-03-25,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Ashanti,0.0
+ORD1928,2024-03-02,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Ashanti,0.1
+ORD1929,2024-02-08,Basic,Monthly,500,Southern Ghana,Desktop,Cancelled,Yes,Central,0.0
+ORD1930,2023-06-18,Basic,Annual,5400,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD1931,2023-10-01,Standard,Monthly,1000,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.0
+ORD1932,2024-08-03,Premium,Annual,16200,Western Ghana,Mobile,Active,No,Western,0.1
+ORD1933,2023-04-19,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1934,2023-04-04,Premium,Monthly,1500,Southern Ghana,Smart TV,Cancelled,Yes,Greater Accra,0.0
+ORD1935,2024-02-06,Standard,Annual,10800,Western Ghana,Desktop,Active,No,Ahafo,0.1
+ORD1936,2024-10-21,Standard,Monthly,1000,Northern Ghana,Desktop,Active,No,Upper East,0.0
+ORD1937,2024-11-02,Basic,Annual,5400,Western Ghana,Mobile,Cancelled,Yes,Oti,0.1
+ORD1938,2023-12-24,Standard,Monthly,1000,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD1939,2023-05-06,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Western,0.1
+ORD1940,2023-01-20,Basic,Monthly,500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD1941,2023-05-12,Basic,Annual,5400,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1942,2023-04-24,Basic,Monthly,500,Southern Ghana,Desktop,Active,No,Central,0.0
+ORD1943,2023-05-26,Standard,Monthly,1000,Western Ghana,Mobile,Cancelled,Yes,Western,0.0
+ORD1944,2023-06-17,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Eastern,0.1
+ORD1945,2024-02-09,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Upper East,0.1
+ORD1946,2024-08-20,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Ahafo,0.1
+ORD1947,2023-03-01,Standard,Annual,10800,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1948,2023-12-15,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Savannah,0.1
+ORD1949,2024-12-07,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Volta,0.0
+ORD1950,2023-09-19,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Oti,0.0
+ORD1951,2023-03-16,Basic,Monthly,500,Western Ghana,Desktop,Cancelled,Yes,Western,0.0
+ORD1952,2023-08-22,Premium,Annual,16200,Southern Ghana,Mobile,Active,No,Greater Accra,0.1
+ORD1953,2024-08-24,Standard,Annual,10800,Northern Ghana,Smart TV,Cancelled,Yes,Volta,0.1
+ORD1954,2023-06-27,Standard,Annual,10800,Western Ghana,Mobile,Cancelled,Yes,Western,0.1
+ORD1955,2023-02-08,Basic,Annual,5400,Western Ghana,Mobile,Active,No,Oti,0.1
+ORD1956,2023-08-20,Premium,Annual,16200,Northern Ghana,Desktop,Cancelled,Yes,Volta,0.1
+ORD1957,2023-03-10,Premium,Annual,16200,Northern Ghana,Smart TV,Cancelled,Yes,Upper East,0.1
+ORD1958,2024-12-11,Standard,Monthly,1000,Southern Ghana,Smart TV,Cancelled,Yes,Central,0.0
+ORD1959,2023-10-04,Standard,Annual,10800,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.1
+ORD1960,2024-04-27,Premium,Monthly,1500,Southern Ghana,Mobile,Active,No,Central,0.0
+ORD1961,2023-11-13,Basic,Monthly,500,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1962,2023-08-06,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Upper East,0.1
+ORD1963,2023-06-11,Standard,Annual,10800,Eastern Ghana,Smart TV,Cancelled,Yes,Northern,0.1
+ORD1964,2023-06-02,Standard,Annual,10800,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1965,2023-07-16,Premium,Monthly,1500,Western Ghana,Smart TV,Cancelled,Yes,Oti,0.0
+ORD1966,2023-05-01,Standard,Monthly,1000,Eastern Ghana,Smart TV,Cancelled,Yes,Bono,0.0
+ORD1967,2023-09-18,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Ashanti,0.0
+ORD1968,2023-12-08,Basic,Monthly,500,Eastern Ghana,Desktop,Active,No,Western,0.0
+ORD1969,2024-11-07,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1970,2023-07-09,Premium,Annual,16200,Eastern Ghana,Desktop,Cancelled,Yes,Northern,0.1
+ORD1971,2023-09-07,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD1972,2024-06-18,Basic,Annual,5400,Northern Ghana,Mobile,Cancelled,Yes,Greater Accra,0.1
+ORD1973,2024-04-20,Standard,Monthly,1000,Western Ghana,Mobile,Active,No,Ashanti,0.0
+ORD1974,2024-08-24,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Western,0.1
+ORD1975,2024-12-08,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD1976,2023-10-08,Standard,Annual,10800,Southern Ghana,Smart TV,Cancelled,Yes,Western,0.1
+ORD1977,2023-03-25,Basic,Monthly,500,Western Ghana,Mobile,Active,No,Eastern,0.0
+ORD1978,2024-02-21,Premium,Annual,16200,Western Ghana,Desktop,Cancelled,Yes,Oti,0.1
+ORD1979,2023-10-06,Basic,Monthly,500,Western Ghana,Mobile,Cancelled,Yes,Ahafo,0.0
+ORD1980,2023-03-16,Standard,Monthly,1000,Northern Ghana,Mobile,Cancelled,Yes,Volta,0.0
+ORD1981,2024-12-02,Premium,Monthly,1500,Northern Ghana,Mobile,Active,No,Upper East,0.0
+ORD1982,2023-02-04,Standard,Monthly,1000,Northern Ghana,Mobile,Active,No,Greater Accra,0.0
+ORD1983,2024-06-02,Premium,Annual,16200,Eastern Ghana,Smart TV,Cancelled,Yes,Eastern,0.1
+ORD1984,2023-02-11,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Volta,0.1
+ORD1985,2023-08-21,Premium,Monthly,1500,Western Ghana,Mobile,Active,No,Oti,0.0
+ORD1986,2023-07-08,Basic,Annual,5400,Southern Ghana,Desktop,Active,No,Central,0.1
+ORD1987,2024-06-06,Premium,Annual,16200,Western Ghana,Desktop,Active,No,Greater Accra,0.1
+ORD1988,2023-09-22,Standard,Annual,10800,Eastern Ghana,Desktop,Active,No,Northern,0.1
+ORD1989,2023-06-25,Standard,Annual,10800,Western Ghana,Mobile,Active,No,Eastern,0.1
+ORD1990,2024-11-02,Standard,Monthly,1000,Eastern Ghana,Mobile,Active,No,Western,0.0
+ORD1991,2024-11-27,Basic,Annual,5400,Northern Ghana,Desktop,Active,No,Volta,0.1
+ORD1992,2024-03-31,Standard,Annual,10800,Northern Ghana,Mobile,Active,No,Upper East,0.1
+ORD1993,2024-09-13,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Northern,0.1
+ORD1994,2024-09-09,Basic,Monthly,500,Southern Ghana,Mobile,Active,No,Western,0.0
+ORD1995,2024-06-26,Basic,Annual,5400,Western Ghana,Smart TV,Cancelled,Yes,Ahafo,0.1
+ORD1996,2024-11-25,Premium,Monthly,1500,Eastern Ghana,Mobile,Active,No,Western North,0.0
+ORD1997,2023-07-31,Basic,Annual,5400,Northern Ghana,Mobile,Active,No,Ashanti,0.1
+ORD1998,2024-01-16,Standard,Annual,10800,Southern Ghana,Mobile,Cancelled,Yes,Central,0.1
+ORD1999,2023-04-19,Premium,Annual,16200,Eastern Ghana,Mobile,Active,No,Eastern,0.1
+ORD2000,2024-10-27,Standard,Annual,10800,Northern Ghana,Desktop,Active,No,Ashanti,0.1
