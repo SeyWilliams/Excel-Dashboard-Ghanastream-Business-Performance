@@ -304,5 +304,5 @@ GhanaStream-Subscription-Analytics/
 
 Emmanuel Williams
 
-Aspiring Data Analyst | Excel | Data Analytics | BusinessIntelligence
+
 
